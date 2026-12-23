@@ -18,4 +18,4 @@ The chart type selector currently offers Pie chart only. Additional chart types 
 
 The page follows the system colour preference by default. The circular sun/moon button overrides it and saves the preference locally. Preview colours follow the active theme through CSS; exported chart graphics retain a white background for consistent exports in either theme.
 
-When changing JavaScript or CSS, increment the asset version query strings in `index.html` in the same commit (currently `v=6`). This helps browsers fetch updated assets rather than cached copies after deployment.
+When changing JavaScript or CSS, increment the asset version query strings in `index.html` in the same commit (currently `v=7`). This helps browsers fetch updated assets rather than cached copies after deployment.
