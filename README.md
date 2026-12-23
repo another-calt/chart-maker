@@ -11,3 +11,9 @@ Open `index.html` in a modern browser.
 In repository Settings > Pages, select Deploy from a branch, then `main` and `/ (root)`, and Save. No build step is needed.
 
 The first version uses native SVG instead of a chart library to support direct vector export and avoid external dependencies.
+
+## Development
+
+The chart type selector currently offers Pie chart only. Additional chart types can be added later.
+
+When changing JavaScript or CSS, increment the asset version query strings in `index.html` in the same commit (currently `v=4`). This helps browsers fetch updated assets rather than cached copies after deployment.
