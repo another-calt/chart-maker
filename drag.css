@@ -1,0 +1,1 @@
+#preview svg{touch-action:none;user-select:none}#preview .slice-boundary{cursor:grab;pointer-events:stroke}#preview .slice-boundary:hover{stroke:var(--focus);stroke-opacity:.5;stroke-width:5}#preview.dragging,#preview.dragging .slice-boundary{cursor:grabbing}.drag-hint{font-size:.875rem;color:var(--muted);margin:0 0 12px}
